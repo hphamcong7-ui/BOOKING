@@ -7,7 +7,7 @@
 * Java (Giao diện Desktop với Swing)
 * SQL Server (Thông qua thư viện mssql-jdbc)
 * Kiến trúc phần mềm MVC (Model - View - Controller)
-* Java Build System (Apache Ant / NetBeans)
+* Java Build System (Eclipse / Visual Code)
 
 **Chức năng**
 * Đăng nhập và Đăng ký tài khoản người dùng
