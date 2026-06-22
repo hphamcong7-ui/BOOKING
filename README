@@ -1,1 +1,20 @@
+# Ứng dụng Đặt phòng (Booking Application)
 
+**Sinh viên thực hiện**
+* Phạm Công
+
+**Công nghệ sử dụng**
+* Java (Giao diện Desktop với Swing)
+* SQL Server (Thông qua thư viện mssql-jdbc)
+* Kiến trúc phần mềm MVC (Model - View - Controller)
+* Java Build System (Apache Ant / NetBeans)
+
+**Chức năng**
+* Đăng nhập và Đăng ký tài khoản người dùng
+* Hiển thị danh sách bất động sản/phòng
+* Thực hiện thao tác đặt phòng (Booking)
+* Thanh toán (Hỗ trợ hiển thị mã QR)
+* Quản lý thông tin người dùng và bất động sản
+* Thống kê hoạt động kinh doanh 
+* Xuất báo cáo doanh thu dưới dạng file CSV
+* Xác thực dữ liệu đầu vào (Input Validation)
